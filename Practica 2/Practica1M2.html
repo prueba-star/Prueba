@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diccionario</title>
+    <link rel="stylesheet" type="text/css" href="css/Practica1M2.css">
+
+</head>
+
+<body>
+    <div id="barrasuperior">
+        <h1>Diccionario</h1>
+        <p id="icono">
+            <!--https://tablericons.com/ -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-book" width="44" height="44"
+                viewBox="0 0 24 24" stroke-width="1.5" stroke="#2c3e50" fill="none" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+                <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+                <line x1="3" y1="6" x2="3" y2="19" />
+                <line x1="12" y1="6" x2="12" y2="19" />
+                <line x1="21" y1="6" x2="21" y2="19" />
+            </svg>
+        </p>
+    </div>
+    <nav class="navegacion-principal">
+        <a href="informacioncreador.html">Creador</a>
+    </nav>
+    <section>
+        <form class="Buscador">
+            <fieldset>
+                <legend>Buscador</legend>
+                <div class="campo">
+                    <input type="text" id="Palabra" placeholder="Escribe la palabra a buscar">
+                </div>
+                <div class="boton">
+                    <button type="button" onclick="BuscarPalabra()">Buscar</button>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+    <section>
+        <h2>Significado:</h2>
+        <p id="Resultado"></p>
+    </section>
+    <section>
+        <form class="Agregar">
+            <fieldset>
+                <legend>Agregar Palabra</legend>
+                <div class="campo1">
+                    <input type="text" id="AgregarPalabra1"
+                        placeholder="Escribe la palabra que quieres agregar con la letra inicial mayúsucla">
+                </div>
+                <div class="campo2">
+                    <input type="text" id="AgregarPalabra2"
+                        placeholder="Escribe la palabra que quieres agregar con la letra inicial minúscula">
+                </div>
+                <div class="campo3">
+                    <input type="text" id="AgregarSignificado" placeholder="Escribe el significado">
+                </div>
+                <div class="BotonAgregar">
+                    <button type="button" onclick="AgregarPalabra()">Agregar</button>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+    <footer>
+        <p>Practica 1 - Diccionario</p>
+        <p>Netica</p>
+    </footer>
+</body>
+
+</html>
